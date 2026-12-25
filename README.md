@@ -1,6 +1,6 @@
 # Attendly frontend
 
-A no-build smart-attendance dashboard designed for an Arduino Uno + RFID reader.
+A no-build smart-attendance dashboard designed for an Arduino Uno + RFID reader
 
 ## Run it
 
