@@ -6,10 +6,13 @@ FILES
   styles.css            design
   app.js                logic: login, database, Arduino connection, Excel export
   config.js             settings: admin Gmail, SAP link, Supabase keys
+  config.example.js     template for config.js (config.js itself is not on GitHub)
   supabase_schema.sql   cloud database tables (run once in Supabase)
   attendly_reader.ino   Arduino Uno sketch that sends card UIDs to the website
 
 FIRST RUN
+  0. If there is no config.js in this folder, copy config.example.js to config.js and fill in your settings.
+     The site cannot sign you in without it.
   1. Double-click start-attendly.command. It starts a local server and opens http://localhost:8080 in Chrome.
      (Keep the Terminal window open while you use the site. If macOS blocks it: right-click → Open.)
      Windows: double-click start-attendly-windows.bat

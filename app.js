@@ -185,6 +185,7 @@
     } catch (ex) { toast("Database error: " + (ex.message || ex)); }
     renderOverview(); renderLearners();
     if (!$('[data-view="attendance"]').hidden) renderAttendanceTable();
+    if (!$('section[data-view="reports"]').hidden) renderInsights();
   };
 
   const renderOverview = () => {
